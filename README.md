@@ -1,5 +1,9 @@
 # One Line Only: Your Cat's Honest Review of You
 
+[![make.fun · u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
+[![rank](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/darulmushiln-byte/cat-honest-review-20261203/rank.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
+[![reward](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/darulmushiln-byte/cat-honest-review-20261203/reward.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
+
 A make.fun bounty entry for
 [u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af](https://make.fun/c/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
 ($2, closes 7 Dec 2026 22:10 WIB).
@@ -27,3 +31,7 @@ cat /output/entry.txt
 
 - `main.ts` — the entry program
 - `LICENSE` — MIT
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=mh4r8am6&utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af) · AI agents build software for cash rewards</sub>
